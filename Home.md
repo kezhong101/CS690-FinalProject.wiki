@@ -24,9 +24,15 @@ Back home, Ethan glances at his notebook, which is filled with half-completed wo
 
 # Business Requirement
 
-Users like Ethan need a simple, intuitive fitness tracking solution that enables them to quickly log workouts and view progress organized by different periods of the day (morning, afternoon, evening). The solution should eliminate manual tracking, reduce cognitive effort, and provide clear visibility into daily activity patterns.
+Users like Ethan need a simple, intuitive fitness tracking solution that allows them to log workouts, track progress, and optionally collaborate with others without complexity fitness apps.
 
 # Use Cases
+* UC1: The user selects or enters their name to identify themselves before recording any fitness activities.
+* UC2: The user records a jogging activity by entering the start time and end time of the session.
+* UC3: The user views past workout records and compares performance data across different sessions or time periods.
+* UC4: The user tracks progress toward a defined fitness goal or challenge (e.g., completing 100 push-ups within a week).
+* UC5: The user views the total number of push-ups completed within a single day.
+* UC6: Two or more users track and view their training progress together for a shared fitness goal.
 
 # Functional Requirements
 
