@@ -24,5 +24,9 @@ Back home, Ethan glances at his notebook, which is filled with half-completed wo
 
 # Business Requirement
 
-## Use Cases
+# Use Cases
+
+# Functional Requirements
+
+# Non-Functional Requirements
 
