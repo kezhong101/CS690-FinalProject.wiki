@@ -36,3 +36,38 @@ Users like Ethan need a simple, intuitive fitness tracking solution that allows 
 * UC4: The user tracks progress toward a defined fitness goal or challenge (e.g., completing 100 push-ups within a week).
 * UC5: Two or more users track and view their training progress together for a shared fitness goal.
 
+
+# Constraints
+
+The user interface shall be console-based.
+
+The system shall be implemented using .NET (latest version, currently .NET 10).
+
+
+# Prototype
+
+A low-fidelity prototype created in Excalidraw illustrating:
+
+Main menu
+
+User name selection
+
+Workout logging flow
+
+Progress viewing screens
+
+
+# Prioritization
+
+## Use Case Prioritization
+High Priority: UC1, UC2, UC3
+  * These are core functionalities required for basic system operation.
+
+## Medium Priority: UC4
+Important for daily tracking but not system-critical.
+
+## Low Priority: UC5
+Enhances collaboration but is not essential for initial functionality.
+
+## Requirement Prioritization Rationale
+Core features such as user identification, workout logging, and progress tracking are prioritized to ensure the system fulfills its main purpose. Shared tracking and advanced comparisons are lower priority since they add value but are not required for minimal system viability.
