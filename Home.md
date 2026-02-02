@@ -60,10 +60,10 @@ Progress viewing screens
 # Prioritization
 
 ## Use Case Prioritization
-High Priority: UC1, UC2, UC3
+High Priority: UC1, UC2
   * These are core functionalities required for basic system operation.
 
-## Medium Priority: UC4
+Medium Priority: UC3, UC4
 Important for daily tracking but not system-critical.
 
 ## Low Priority: UC5
