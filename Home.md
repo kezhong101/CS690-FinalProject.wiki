@@ -64,10 +64,10 @@ High Priority: UC1, UC2
   * These are core functionalities required for basic system operation.
 
 Medium Priority: UC3, UC4
-Important for daily tracking but not system-critical.
+  * Important for daily tracking but not system-critical.
 
-## Low Priority: UC5
-Enhances collaboration but is not essential for initial functionality.
+Low Priority: UC5
+  * Enhances collaboration but is not essential for initial functionality.
 
 ## Requirement Prioritization Rationale
 Core features such as user identification, workout logging, and progress tracking are prioritized to ensure the system fulfills its main purpose. Shared tracking and advanced comparisons are lower priority since they add value but are not required for minimal system viability.
