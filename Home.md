@@ -31,7 +31,7 @@ Users like Ethan need a simple, intuitive fitness tracking solution that allows 
   * [FR1: User Identification](https://github.com/kezhong101/CS690-FinalProject/issues/1#issue-3886884096)
   * [FR2: User-Associated Activities](https://github.com/kezhong101/CS690-FinalProject/issues/2#issue-3886911372)
 
-* UC2: The user records a jogging activity by entering the start time and end time of the session.
+* UC2: The user logs activities along with their associated attributes.
 * UC3: The user views past workout records and compares performance data across different sessions or time periods.
 * UC4: The user tracks progress toward a defined fitness goal or challenge (e.g., completing 100 push-ups within a week).
 * UC5: The user views the total number of push-ups completed within a single day.
