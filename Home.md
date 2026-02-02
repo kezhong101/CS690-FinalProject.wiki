@@ -32,9 +32,22 @@ Users like Ethan need a simple, intuitive fitness tracking solution that allows 
   * [FR2: User-Associated Activities](https://github.com/kezhong101/CS690-FinalProject/issues/2#issue-3886911372)
 
 * UC2: The user logs activities along with their associated attributes.
+  * [FR3: Record jog start time and end time](https://github.com/kezhong101/CS690-FinalProject/issues/3#issue-3887038887)
+  * [FR9: Log push-up counts multiple times per day](https://github.com/kezhong101/CS690-FinalProject/issues/9#issue-3887052333)
+  * [FR5: Persistently store workout records](https://github.com/kezhong101/CS690-FinalProject/issues/5#issue-3887044254)
+
 * UC3: The user views past workout records and compares performance data across different sessions or time periods.
+  * [FR4: Calculate and display jog duration](https://github.com/kezhong101/CS690-FinalProject/issues/4#issue-3887042616)
+  * [FR6: View and compare workout history by date](https://github.com/kezhong101/CS690-FinalProject/issues/6#issue-3887046153)
+  * [FR10: Calculate and display daily push-up total](https://github.com/kezhong101/CS690-FinalProject/issues/10#issue-3887054625)
+
 * UC4: The user tracks progress toward a defined fitness goal or challenge (e.g., completing 100 push-ups within a week).
+  * [FR7: Create fitness goals or challenges](https://github.com/kezhong101/CS690-FinalProject/issues/7#issue-3887048109)
+  * [FR8: Track and display goal progress](https://github.com/kezhong101/CS690-FinalProject/issues/8#issue-3887050229)
+
 * UC5: Two or more users track and view their training progress together for a shared fitness goal.
+  * [FR11: Join a shared fitness goal](https://github.com/kezhong101/CS690-FinalProject/issues/11#issue-3887056609)
+  * [FR12: View individual progress for shared goals](https://github.com/kezhong101/CS690-FinalProject/issues/12#issue-3887058095)
 
 
 # Constraints
