@@ -24,6 +24,8 @@ Back home, Ethan glances at his notebook, which is filled with half-completed wo
 
 # Business Requirement
 
+Users like Ethan need a simple, intuitive fitness tracking solution that enables them to quickly log workouts and view progress organized by different periods of the day (morning, afternoon, evening). The solution should eliminate manual tracking, reduce cognitive effort, and provide clear visibility into daily activity patterns.
+
 # Use Cases
 
 # Functional Requirements
