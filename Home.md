@@ -27,7 +27,7 @@ Back home, Ethan glances at his notebook, which is filled with half-completed wo
 Users like Ethan need a simple, intuitive fitness tracking solution that allows them to log workouts, track progress, and optionally collaborate with others without complexity fitness apps.
 
 # Use Cases
-* UC1: The user selects or enters their name to identify themselves before recording any fitness activities.
+* UC1: The user selects their name to identify themselves before recording any fitness activities.
   * [FR1: User Identification](https://github.com/kezhong101/CS690-FinalProject/issues/1#issue-3886884096)
   * [FR2: User-Associated Activities](https://github.com/kezhong101/CS690-FinalProject/issues/2#issue-3886911372)
 
