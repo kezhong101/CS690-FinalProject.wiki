@@ -34,6 +34,5 @@ Users like Ethan need a simple, intuitive fitness tracking solution that allows 
 * UC2: The user logs activities along with their associated attributes.
 * UC3: The user views past workout records and compares performance data across different sessions or time periods.
 * UC4: The user tracks progress toward a defined fitness goal or challenge (e.g., completing 100 push-ups within a week).
-* UC5: The user views the total number of push-ups completed within a single day.
-* UC6: Two or more users track and view their training progress together for a shared fitness goal.
+* UC5: Two or more users track and view their training progress together for a shared fitness goal.
 
