@@ -55,10 +55,9 @@ Users like Ethan need a simple, intuitive fitness tracking solution that allows 
 
 
 # Constraints
+  * The UI will be console-based.
+  * You have to use dotnet latest version (10 currently).
 
-The user interface shall be console-based.
-
-The system shall be implemented using .NET (latest version, currently .NET 10).
 
 
 # Prototype
