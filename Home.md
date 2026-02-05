@@ -49,6 +49,10 @@ Users like Ethan need a simple, intuitive fitness tracking solution that allows 
   * [FR11: Join a shared fitness goal](https://github.com/kezhong101/CS690-FinalProject/issues/11#issue-3887056609)
   * [FR12: View individual progress for shared goals](https://github.com/kezhong101/CS690-FinalProject/issues/12#issue-3887058095)
 
+# Non-functional requirements
+ * [NFR1: Simple and intuitive console interaction](https://github.com/kezhong101/CS690-FinalProject/issues/13#issue-3903465106)
+ * [NFR2: Maintainable and modular system design](https://github.com/kezhong101/CS690-FinalProject/issues/14#issue-3903467411)
+
 
 # Constraints
 
