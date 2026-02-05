@@ -67,7 +67,7 @@ User name selection
 
 Workout logging flow
 
-Progress viewing screens
+<img width="1130" height="579" alt="Screenshot 2026-02-05 at 2 23 49 PM" src="https://github.com/user-attachments/assets/d212a796-f8ff-4997-8447-5d7f6f69bd99" />
 
 
 # Prioritization
