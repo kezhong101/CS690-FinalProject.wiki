@@ -102,3 +102,8 @@ Core features such as user identification, workout logging, and progress trackin
 * UC3: The user views past workout records and compares performance data across different sessions or time periods.
 <img width="615" height="559" alt="Screenshot 2026-02-18 at 8 31 51 PM" src="https://github.com/user-attachments/assets/2057222b-986b-4349-b304-d38fa764858f" />
 
+* UC4: The user tracks progress toward a defined fitness goal or challenge (e.g., completing 100 push-ups within a week).
+<img width="644" height="454" alt="Screenshot 2026-02-18 at 8 38 27 PM" src="https://github.com/user-attachments/assets/2f685618-0a90-4021-bacd-002820575d94" />
+
+* UC5: Two or more users track and view their training progress together for a shared fitness goal.
+
