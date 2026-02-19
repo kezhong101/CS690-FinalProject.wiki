@@ -97,4 +97,6 @@ Core features such as user identification, workout logging, and progress trackin
 <img width="569" height="404" alt="Screenshot 2026-02-18 at 7 58 08 PM" src="https://github.com/user-attachments/assets/c377c8ba-9505-4d15-9b1d-2ada564fdadd" />
 
 * UC2: The user logs activities along with their associated attributes.
+<img width="688" height="1015" alt="Screenshot 2026-02-18 at 8 23 14 PM" src="https://github.com/user-attachments/assets/a14607cc-ae28-4925-b85d-ea64a2fdfeef" />
+
 
