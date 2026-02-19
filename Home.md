@@ -106,4 +106,4 @@ Core features such as user identification, workout logging, and progress trackin
 <img width="644" height="454" alt="Screenshot 2026-02-18 at 8 38 27 PM" src="https://github.com/user-attachments/assets/2f685618-0a90-4021-bacd-002820575d94" />
 
 * UC5: Two or more users track and view their training progress together for a shared fitness goal.
-
+<img width="651" height="420" alt="Screenshot 2026-02-18 at 8 47 50 PM" src="https://github.com/user-attachments/assets/a3dbfb6d-6f44-44f9-8f1d-14183ecb51a7" />
