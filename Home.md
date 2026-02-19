@@ -87,3 +87,8 @@ Low Priority: UC5
 
 ### Requirement Prioritization Rationale
 Core features such as user identification, workout logging, and progress tracking are prioritized to ensure the system fulfills its main purpose. Shared tracking and advanced comparisons are lower priority since they add value but are not required for minimal system viability.
+
+# Domain model
+<img width="785" height="525" alt="Screenshot 2026-02-18 at 7 33 28 PM" src="https://github.com/user-attachments/assets/6d589566-91a7-4e85-a1e8-5ea032e6ccd5" />
+
+
