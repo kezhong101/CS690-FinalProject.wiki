@@ -91,4 +91,10 @@ Core features such as user identification, workout logging, and progress trackin
 # Domain model
 <img width="785" height="525" alt="Screenshot 2026-02-18 at 7 33 28 PM" src="https://github.com/user-attachments/assets/6d589566-91a7-4e85-a1e8-5ea032e6ccd5" />
 
+# Activity diagrams
+
+* UC1: The user selects their name to identify themselves before recording any fitness activities.
+<img width="569" height="404" alt="Screenshot 2026-02-18 at 7 58 08 PM" src="https://github.com/user-attachments/assets/c377c8ba-9505-4d15-9b1d-2ada564fdadd" />
+
+* UC2: The user logs activities along with their associated attributes.
 
