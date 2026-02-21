@@ -110,3 +110,6 @@ Core features such as user identification, workout logging, and progress trackin
 
 # Architecture
 <img width="492" height="507" alt="Screenshot 2026-02-18 at 9 00 11 PM" src="https://github.com/user-attachments/assets/4f7c1fee-fa11-495e-aea3-3947a5b5797c" />
+
+# User Interface
+<img width="1444" height="964" alt="Screenshot 2026-02-20 at 7 39 12 PM" src="https://github.com/user-attachments/assets/844cc58d-faa3-4b63-b5c2-a9e8b30bf0f1" />
