@@ -1,5 +1,3 @@
-# Deployment Guide
-
 This document explains how to download, run, and maintain the
 application.
 
